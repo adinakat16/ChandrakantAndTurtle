@@ -18,9 +18,15 @@ function badgeHtml(availability) {
   return `<span class="badge ${b.cls}">${b.label}</span>`;
 }
 
-function enquireUrl(title) {
-  const params = new URLSearchParams({ type: 'Commission', artwork: title });
-  return `contact.html?${params.toString()}`;
+function openEnquiry(artwork) {
+  if (window.EmailComposer) {
+    window.EmailComposer.open({
+      subject: 'Enquiry about "' + artwork.title + '"',
+      body: 'Hello Chandrakant,\n\nI came across your work "' + artwork.title + '" (' + artwork.medium + ') on your website and would love to know more.\n\nLooking forward to hearing from you.',
+    });
+  } else {
+    window.location.href = 'contact.html';
+  }
 }
 
 /* ── Artwork card (gallery grid) ── */
@@ -114,9 +120,9 @@ function injectModal() {
         <div class="artwork-modal-desc" id="modal-desc"></div>
         <div class="artwork-modal-badge" id="modal-badge"></div>
         <div class="artwork-modal-footer">
-          <a id="modal-enquire" href="#" class="artwork-modal-enquire-link">
+          <button id="modal-enquire" class="artwork-modal-enquire-link" type="button">
             Enquire about this work →
-          </a>
+          </button>
         </div>
       </div>
     </div>
@@ -166,7 +172,8 @@ function openModal(artworkId) {
   }
 
   document.getElementById('modal-badge').innerHTML = badgeHtml(artwork.availability);
-  document.getElementById('modal-enquire').href = enquireUrl(artwork.title);
+  const enquireBtn = document.getElementById('modal-enquire');
+  enquireBtn.onclick = function () { openEnquiry(artwork); };
 
   modal.setAttribute('aria-hidden', 'false');
   modal.classList.add('open');

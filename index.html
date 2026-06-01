@@ -131,6 +131,7 @@
   <script src="js/artworks-data.js"></script>
   <script src="js/media-links-data.js"></script>
   <script src="js/gallery.js"></script>
+  <script src="js/email-composer.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', function () {
       var strip = document.getElementById('home-media-strip');
@@ -142,8 +143,7 @@
         return '<a href="' + l.url + '" target="_blank" rel="noopener noreferrer" class="media-link-card" aria-label="' + l.title + '">'
           + '<span class="media-link-platform">' + (ICON[l.platform] || '🔗') + ' ' + l.platform + '</span>'
           + '<span class="media-link-title">' + l.title + '</span>'
-          + '<span class="media-link-category">' + l.category + '</span>'
-          + '<span class="media-link-arrow">→</span></a>';
+          + '<span class="media-link-category"          + '<span class="media-link-arrow">\u2192</span></a>';
       }).join('');
     });
   </script>

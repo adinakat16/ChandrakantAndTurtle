@@ -864,6 +864,10 @@ img.img-loaded { opacity: 1; }
   letter-spacing: 0.06em;
   color: var(--color-stone);
   text-decoration: none;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
   transition: color var(--transition);
 }
 .artwork-modal-enquire-link:hover { color: var(--color-sienna); }
@@ -928,3 +932,117 @@ img.img-loaded { opacity: 1; }
 }
 .media-link-card:hover .media-link-arrow { color: var(--color-sienna); }
 
+
+/* ── EMAIL COMPOSER MODAL ── */
+.email-composer {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+.email-composer.open { display: flex; }
+
+.ec-scrim {
+  position: absolute;
+  inset: 0;
+  background: rgba(59,50,41,0.65);
+  backdrop-filter: blur(2px);
+  animation: scrim-in var(--transition) forwards;
+}
+
+.ec-panel {
+  position: relative;
+  z-index: 1;
+  background: var(--color-cream);
+  border-radius: var(--radius-card);
+  max-width: 560px;
+  width: calc(100% - 32px);
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: panel-in var(--transition) forwards;
+  display: flex;
+  flex-direction: column;
+}
+
+.ec-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-xl) var(--space-xl) var(--space-md);
+  border-bottom: 0.5px solid #D3D1C7;
+}
+.ec-title {
+  font: 500 22px/1.2 var(--font-serif);
+  color: var(--color-dark);
+}
+.ec-close {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(59,50,41,0.08);
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--color-stone);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--transition);
+  flex-shrink: 0;
+}
+.ec-close:hover { background: rgba(59,50,41,0.16); color: var(--color-dark); }
+
+.ec-body {
+  padding: var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  flex: 1;
+}
+
+.ec-field { display: flex; flex-direction: column; gap: 5px; }
+.ec-label {
+  font: var(--text-label);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-stone);
+}
+.ec-to-display {
+  font: var(--text-body);
+  color: var(--color-stone);
+  padding: 10px 0;
+  border-bottom: 0.5px solid #D3D1C7;
+}
+.ec-input {
+  font: var(--text-body);
+  color: var(--color-dark);
+  background: #fff;
+  border: 1px solid #D3D1C7;
+  border-radius: 8px;
+  padding: 10px 14px;
+  outline: none;
+  transition: border-color var(--transition);
+  width: 100%;
+}
+.ec-input:focus { border-color: var(--color-sienna); }
+.ec-textarea { min-height: 130px; resize: vertical; font-family: var(--font-sans); }
+
+.ec-footer {
+  padding: var(--space-md) var(--space-xl) var(--space-xl);
+  border-top: 0.5px solid #D3D1C7;
+}
+.ec-hint {
+  font: var(--text-caption);
+  color: var(--color-stone);
+  margin-bottom: var(--space-md);
+  max-width: none;
+  opacity: 0.8;
+}
+.ec-actions { display: flex; gap: var(--space-sm); flex-wrap: wrap; }
+
+@media (max-width: 480px) {
+  .ec-panel { width: 100%; max-height: 100vh; border-radius: var(--radius-card) var(--radius-card) 0 0; margin-top: auto; }
+  .email-composer { align-items: flex-end; }
+}
