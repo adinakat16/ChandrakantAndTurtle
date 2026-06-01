@@ -18,15 +18,17 @@ function badgeHtml(availability) {
   return `<span class="badge ${b.cls}">${b.label}</span>`;
 }
 
+const ENQUIRY_EMAIL = 'chandrakanthalyal4@gmail.com';
+
 function openEnquiry(artwork) {
-  if (window.EmailComposer) {
-    window.EmailComposer.open({
-      subject: 'Enquiry about "' + artwork.title + '"',
-      body: 'Hello Chandrakant,\n\nI came across your work "' + artwork.title + '" (' + artwork.medium + ') on your website and would love to know more.\n\nLooking forward to hearing from you.',
-    });
-  } else {
-    window.location.href = 'contact.html';
-  }
+  var subject = encodeURIComponent('Enquiry about "' + artwork.title + '"');
+  var body    = encodeURIComponent(
+    'Hello Chandrakant,\n\n'
+    + 'I came across your work "' + artwork.title + '" (' + artwork.medium + ') on your website'
+    + ' and would love to know more.\n\n'
+    + 'Looking forward to hearing from you.'
+  );
+  window.location.href = 'mailto:' + ENQUIRY_EMAIL + '?subject=' + subject + '&body=' + body;
 }
 
 /* ── Artwork card (gallery grid) ── */
