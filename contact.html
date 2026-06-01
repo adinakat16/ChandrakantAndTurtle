@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contact Chandrakant Halyal — Commissions, Exhibitions &amp; Conservation</title>
+  <meta name="description" content="Enquire about commissions, exhibitions, conservation collaborations, or workshops with Chandrakant Halyal. Aami Art Studio, Ganeshpeth, Panchgani.">
+  <meta name="author" content="Chandrakant Halyal">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Chandrakant Halyal">
+  <meta property="og:title" content="Contact Chandrakant Halyal — Commissions, Exhibitions &amp; Conservation">
+  <meta property="og:description" content="Enquire about commissions, exhibitions, conservation collaborations, or workshops with Chandrakant Halyal. Aami Art Studio, Ganeshpeth, Panchgani.">
+  <meta property="og:image" content="https://chandrakant-portfolio.vercel.app/assets/heroSection3-DFAnl0g3.jpg">
+  <meta property="og:url" content="https://chandrakanthalyal.com/contact.html">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Person Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Chandrakant Halyal",
+    "jobTitle": "Artist and Conservationist",
+    "description": "Indian painter, sculptor, and turtle conservationist based in Panchgani, Maharashtra. Trained at Sir J.J. School of Art, Mumbai.",
+    "url": "https://chandrakanthalyal.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Panchgani",
+      "addressRegion": "Maharashtra",
+      "addressCountry": "IN"
+    },
+    "alumniOf": {
+      "@type": "EducationalOrganization",
+      "name": "Sir J.J. School of Art, Mumbai"
+    },
+    "sameAs": ["https://www.instagram.com/chandrakanthalyal/"]
+  }
+  </script>
+
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <nav id="site-nav" class="site-nav" aria-label="Main navigation"></nav>
+
+  <main>
+
+    <!-- ── PAGE HERO ── -->
+    <div class="page-hero section" style="padding-bottom: var(--space-xl);">
+      <div class="container">
+        <span class="section-label">Get in touch</span>
+        <h1>For commissions, exhibitions, collaborations, or conservation inquiries.</h1>
+      </div>
+    </div>
+
+    <!-- ── CONTACT LAYOUT ── -->
+    <section class="section" style="padding-top: 0;" aria-label="Contact form and studio information">
+      <div class="container">
+        <div class="contact-layout">
+
+          <!-- Left: Studio info + inquiry types -->
+          <div class="contact-info">
+            <h2>Let's talk.</h2>
+            <p>Each inquiry is read personally. I'll be in touch as soon as I can — usually within a few days.</p>
+
+            <div class="studio-block">
+              <span class="studio-label">Studio</span>
+              <address>
+                Aami Art Studio<br>
+                Ganeshpeth<br>
+                Panchgani, Maharashtra
+              </address>
+            </div>
+
+            <div class="inquiry-list">
+              <span class="section-label">Inquiry types</span>
+              <ul>
+                <li>Commission</li>
+                <li>Exhibition</li>
+                <li>Conservation Collaboration</li>
+                <li>Workshop</li>
+                <li>Other</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right: Form -->
+          <div>
+            <!--
+              Replace YOUR_FORM_ID with your Formspree form ID.
+              Alternatively use Netlify Forms by adding data-netlify="true"
+              and removing the action attribute.
+            -->
+            <form
+              class="contact-form"
+              action="https://formspree.io/f/YOUR_FORM_ID"
+              method="POST"
+              aria-label="Contact form"
+              novalidate>
+
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your name"
+                  required
+                  autocomplete="name">
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="your@email.com"
+                  required
+                  autocomplete="email">
+              </div>
+
+              <div class="form-group">
+                <label for="inquiry-type">Inquiry type</label>
+                <select id="inquiry-type" name="inquiry_type" required>
+                  <option value="" disabled selected>Select an inquiry type</option>
+                  <option value="Commission">Commission</option>
+                  <option value="Exhibition">Exhibition</option>
+                  <option value="Conservation Collaboration">Conservation Collaboration</option>
+                  <option value="Workshop">Workshop</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Tell me what you have in mind…"
+                  required></textarea>
+              </div>
+
+              <div>
+                <button type="submit" class="btn btn-primary">Send message</button>
+              </div>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="site-footer" class="site-footer" aria-label="Site footer"></footer>
+
+  <script src="js/components.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

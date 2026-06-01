@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turtle Conservation — Chandrakant Halyal, Maharashtra</title>
+  <meta name="description" content="Chandrakant Halyal's turtle conservation work — metal tagging on Maharashtra's west coast, collaboration with Turtle Survival Alliance, and India's first prosthetic turtle flipper.">
+  <meta name="author" content="Chandrakant Halyal">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Chandrakant Halyal">
+  <meta property="og:title" content="Turtle Conservation — Chandrakant Halyal, Maharashtra">
+  <meta property="og:description" content="Chandrakant Halyal's turtle conservation work — metal tagging on Maharashtra's west coast, collaboration with Turtle Survival Alliance, and India's first prosthetic turtle flipper.">
+  <meta property="og:image" content="https://chandrakant-portfolio.vercel.app/assets/conservation-CIBnNbgY.jpg">
+  <meta property="og:url" content="https://chandrakanthalyal.com/conservation.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Chandrakant Halyal","jobTitle":"Artist and Conservationist","url":"https://chandrakanthalyal.com","address":{"@type":"PostalAddress","addressLocality":"Panchgani","addressRegion":"Maharashtra","addressCountry":"IN"},"alumniOf":{"@type":"EducationalOrganization","name":"Sir J.J. School of Art, Mumbai"},"sameAs":["https://www.instagram.com/chandrakanthalyal/"]}
+  </script>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <nav id="site-nav" class="site-nav" aria-label="Main navigation"></nav>
+  <main>
+
+    <!-- HERO — Indigo background (only this page) -->
+    <header class="conservation-hero" aria-label="Conservation page hero">
+      <div class="conservation-hero-bg" style="background-image:url('https://chandrakant-portfolio.vercel.app/assets/conservation-CIBnNbgY.jpg');background-size:cover;background-position:center;"></div>
+      <div class="conservation-hero-content">
+        <span class="section-label" style="color:rgba(245,239,228,0.6);">Conservation</span>
+        <h1>A turtle that should not have survived.</h1>
+      </div>
+    </header>
+
+    <!-- Body returns to cream -->
+    <div style="background:var(--color-cream);">
+
+      <!-- Intro + 4 cards -->
+      <section class="section" aria-labelledby="conservation-intro">
+        <div class="container">
+          <div style="max-width:680px;">
+            <p style="font:var(--text-body-l);margin-bottom:var(--space-lg);">My conservation work began on the west coast of Maharashtra — metal tagging, rescue, rehabilitation of freshwater turtles in rural areas where awareness was the only tool we had. Over the years I have collaborated with the Turtle Survival Alliance, turning products and artworks into conservation funds and, more importantly, into stories carried into new homes.</p>
+            <p style="font:var(--text-body-l);opacity:0.8;">The work I am most proud of is India's first prosthetic turtle flipper. The first time it worked — when the turtle pushed forward, clumsy but determined, and actually moved through the water — it felt like watching one of my sculptures step off the pedestal and walk away. In that moment, art, craft, and care were all the same thing.</p>
+          </div>
+          <div class="conservation-cards" style="margin-top:var(--space-2xl);">
+            <div class="conservation-card">
+              <span class="conservation-card-num">01</span>
+              <h3>India's first prosthetic turtle flipper</h3>
+              <p>Working with vets and conservationists, Chandrakant helped design and shape India's first prosthetic turtle flipper — a replacement that moves with the animal's own rhythm.</p>
+            </div>
+            <div class="conservation-card">
+              <span class="conservation-card-num">02</span>
+              <h3>Maharashtra coast — tagging &amp; rescue</h3>
+              <p>Volunteer and hands-on experience in metal tagging and rescue operations on the west coast of Maharashtra, protecting nesting sites and injured turtles.</p>
+            </div>
+            <div class="conservation-card">
+              <span class="conservation-card-num">03</span>
+              <h3>Turtle Survival Alliance</h3>
+              <p>Collaboration with the Turtle Survival Alliance — products and artworks turned into conservation funds, workshops, and stories carried into new homes.</p>
+            </div>
+            <div class="conservation-card">
+              <span class="conservation-card-num">04</span>
+              <h3>Rural freshwater turtle rehabilitation</h3>
+              <p>Rescue and rehabilitation of freshwater turtles in rural Maharashtra, using awareness as the primary tool for protection where resources are few.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recognition & Media -->
+      <section class="section" style="padding-top:0;" aria-labelledby="media-heading">
+        <div class="container">
+          <span class="section-label">Recognition &amp; media</span>
+          <h2 id="media-heading" style="margin-bottom:var(--space-xl);">In the press and online</h2>
+          <div class="media-strip" id="media-strip" aria-label="Press and media links"></div>
+        </div>
+      </section>
+
+      <!-- Closing pull quote -->
+      <section class="section" style="padding-top:0;" aria-label="Closing reflection">
+        <div class="container">
+          <div class="divider"></div>
+          <blockquote class="pull-quote" style="margin-bottom:var(--space-2xl);">
+            "The turtles keep returning to the same beaches. I am not sure the beaches will always be there to receive them."
+          </blockquote>
+          <div style="display:flex;gap:var(--space-md);flex-wrap:wrap;">
+            <a href="contact.html?type=Conservation+Collaboration" class="btn btn-primary">Get involved</a>
+            <a href="gallery.html" class="btn btn-secondary">View conservation artworks</a>
+          </div>
+        </div>
+      </section>
+
+    </div><!-- /cream wrapper -->
+
+  </main>
+  <footer id="site-footer" class="site-footer" aria-label="Site footer"></footer>
+  <script src="js/components.js"></script>
+  <script src="js/media-links-data.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var strip = document.getElementById('media-strip');
+      if (!strip || !window.MediaLinksData) return;
+      var links = MediaLinksData.getAll();
+      if (!links.length) { strip.innerHTML = '<p style="color:var(--color-stone);font-size:14px;">No media links yet.</p>'; return; }
+      var ICON = { Instagram: '📷', YouTube: '▶', Facebook: '🌐', X: '𝕏', Other: '🔗' };
+      strip.innerHTML = links.map(function (l) {
+        return '<a href="' + l.url + '" target="_blank" rel="noopener noreferrer" class="media-link-card" aria-label="' + l.title + '">'
+          + '<span class="media-link-platform">' + (ICON[l.platform] || '🔗') + ' ' + l.platform + '</span>'
+          + '<span class="media-link-title">' + l.title + '</span>'
+          + '<span class="media-link-category">' + l.category + '</span>'
+          + '<span class="media-link-arrow">→</span></a>';
+      }).join('');
+    });
+  </script>
+</body>
+</html>
