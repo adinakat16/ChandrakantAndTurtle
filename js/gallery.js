@@ -231,6 +231,7 @@ function lazyLoadNew(root) {
       if (!entry.isIntersecting) return;
       const img = entry.target;
       img.src = img.dataset.src;
+      img.removeAttribute('data-src');
       img.addEventListener('load',  () => img.classList.add('img-loaded'), { once: true });
       img.addEventListener('error', () => img.classList.add('img-loaded'), { once: true });
       obs.unobserve(img);

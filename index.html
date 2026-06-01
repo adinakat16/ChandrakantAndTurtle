@@ -142,7 +142,8 @@
         return '<a href="' + l.url + '" target="_blank" rel="noopener noreferrer" class="media-link-card" aria-label="' + l.title + '">'
           + '<span class="media-link-platform">' + (ICON[l.platform] || '🔗') + ' ' + l.platform + '</span>'
           + '<span class="media-link-title">' + l.title + '</span>'
-          + '<span class="media-link-category"          + '<span class="media-link-arrow">\u2192</span></a>';
+          + '<span class="media-link-category">' + l.category + '</span>'
+          + '<span class="media-link-arrow">\u2192</span></a>';
       }).join('');
     });
   </script>

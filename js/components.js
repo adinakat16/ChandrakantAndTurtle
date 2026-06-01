@@ -116,6 +116,7 @@ function initLazyLoad() {
       if (!entry.isIntersecting) return;
       const img = entry.target;
       img.src = img.dataset.src;
+      img.removeAttribute('data-src'); // Remove so CSS img[data-src]{opacity:0} stops applying
       img.addEventListener('load', () => img.classList.add('img-loaded'), { once: true });
       img.addEventListener('error', () => img.classList.add('img-loaded'), { once: true });
       obs.unobserve(img);
